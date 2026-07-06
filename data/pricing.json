@@ -1,0 +1,19 @@
+{
+  "travelPerMile": 1.5,
+  "minimumPrice": 30,
+
+  "grass": {
+    "short": 0.9,
+    "normal": 1.0,
+    "tall": 1.25,
+    "veryTall": 1.5,
+    "overgrown": 2.0
+  },
+
+  "difficulty": {
+    "easy": 0.9,
+    "normal": 1.0,
+    "obstacles": 1.2,
+    "steep": 1.5
+  }
+}
